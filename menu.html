@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+	<title>Меню</title>
+	<style>
+		body {
+			font-family: Arial;
+			text-align: center;
+		}
+
+		ul, ol {
+			display: inline-block;
+			text-align: left;
+		}
+
+		#musicBtn {
+			position: fixed;
+			bottom: 20px;
+			right: 20px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<h1>Наше меню</h1>
+
+	<h3>Топ-3 хита продаж:</h3>
+	<ol>
+		<li>Классическая шаурма с курицей — 220 руб.</li>
+		<li>Сырная шаурма — 250 руб.</li>
+		<li>Кофе Капучино — 110 руб.</li>
+	</ol>
+
+	<h3>Другие блюда и напитки:</h3>
+	<ul>
+		<li>Шаурма на тарелке — 300 руб.</li>
+		<li>Картофель фри — 120 руб.</li>
+		<li>Чай черный / зеленый — 60 руб.</li>
+		<li>Кофе Американо — 110 руб.</li>
+	</ul>
+
+	<p><a href="index.html">Вернуться на главную</a></p>
+
+	<button id="musicBtn" onclick="toggleMusic()">Включить музыку</button>
+	<audio id="player" src="music.mp3" loop></audio>
+
+	<script>
+		function toggleMusic() {
+			let player = document.getElementById("player");
+			let btn = document.getElementById("musicBtn");
+
+			if (player.paused) {
+				player.play();
+				btn.innerText = "Выключить музыку";
+			} else {
+				player.pause();
+				btn.innerText = "Включить музыку";
+			}
+		}
+	</script>
+
+</body>
+</html>

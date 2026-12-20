@@ -1,0 +1,73 @@
+<!doctype html>
+<html>
+<head>
+	<title>Свежая шаурма и горячий кофе</title>
+	<style>
+		body {
+			font-family: Arial;
+			text-align: center;
+		}
+
+		ul, ol {
+			display: inline-block;
+			text-align: left;
+		}
+
+		#musicBtn {
+			position: fixed;
+			bottom: 20px;
+			right: 20px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<h1>Свежая шаурма и горячий кофе</h1>
+	<p>Готовим из свежих продуктов каждый день. Быстрая подача и доступные цены для сытного обеда или перекуса.</p>
+
+	<img src="shaurma.jpg" alt="Шаурма" width="250">
+
+	<p><a href="menu.html">Посмотреть меню и цены</a></p>
+
+	<h3>Почему выбирают нас:</h3>
+	<ul>
+		<li>Только свежее мясо и хрустящие овощи</li>
+		<li>Фирменный чесночный и сырный соус</li>
+		<li>Зерновой кофе свежего помола</li>
+	</ul>
+
+	<h3>Как получить заказ без очереди:</h3>
+	<ol>
+		<li>Выберите блюда в разделе меню</li>
+		<li>Назовите заказ на кассе или по телефону</li>
+		<li>Заберите горячий заказ через 5 минут</li>
+	</ol><br><br>
+
+	<button onclick="showPromo()">Узнать акцию дня</button>
+	<p id="promo"></p>
+
+	<button id="musicBtn" onclick="toggleMusic()">Включить музыку</button>
+	<audio id="player" src="music.mp3" loop></audio>
+
+	<script>
+		function toggleMusic() {
+			let player = document.getElementById("player");
+			let btn = document.getElementById("musicBtn");
+
+			if (player.paused) {
+				player.play();
+				btn.innerText = "Выключить музыку";
+			} else {
+				player.pause();
+				btn.innerText = "Включить музыку";
+			}
+		}
+
+		function showPromo() {
+			document.getElementById("promo").innerText = "Акция дня: при заказе любой шаурмы горячий чай или кофе со скидкой 20%.";
+		}
+	</script>
+
+</body>
+</html>
