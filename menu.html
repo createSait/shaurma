@@ -1,49 +1,118 @@
 <!doctype html>
 <html>
 <head>
-	<title>Меню</title>
+	<title>Меню и цены</title>
 	<style>
 		body {
 			font-family: Arial;
 			text-align: center;
+			background-color: #fff8eb;
+			color: #2b1810;
+			margin: 0;
+			padding: 20px;
+		}
+
+		h1 {
+			color: #b82914;
+			font-size: 36px;
+			text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+		}
+
+		h3 {
+			color: #d9531e;
+			margin-top: 30px;
+		}
+
+		p {
+			max-width: 650px;
+			margin: 12px auto;
+			line-height: 1.6;
+			font-size: 17px;
 		}
 
 		ul, ol {
 			display: inline-block;
 			text-align: left;
+			background-color: white;
+			padding: 20px 40px;
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+			line-height: 1.8;
+			font-size: 18px;
 		}
 
-		#musicBtn {
-			position: fixed;
-			bottom: 20px;
-			right: 20px;
+		a {
+			display: inline-block;
+			background-color: #d9531e;
+			color: white;
+			text-decoration: none;
+			font-weight: bold;
+			font-size: 18px;
+			padding: 14px 28px;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+			margin: 10px 0;
+		}
+
+		a:hover {
+			background-color: #b82914;
+		}
+
+		button {
+			background-color: #b82914;
+			color: white;
+			border: none;
+			font-size: 16px;
+			padding: 12px 24px;
+			cursor: pointer;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+		}
+
+		footer {
+			margin-top: 30px;
+			padding-top: 20px;
+			border-top: 2px solid #e0cbb3;
+			font-size: 15px;
 		}
 	</style>
 </head>
 
 <body>
 
-	<h1>Наше меню</h1>
+	<h1>Наше меню и цены</h1>
+	<p>Все порции у нас честные и плотные. Одной стандартной шаурмой спокойно наедается взрослый человек. Если не любите лук, зелень или хотите поострее, просто скажите об этом на кассе перед сборкой, повар без проблем уберет лишнее или добавит перца халапеньо.</p>
 
-	<h3>Топ-3 хита продаж:</h3>
+	<h3>Топ 3 хита продаж</h3>
 	<ol>
-		<li>Классическая шаурма с курицей — 220 руб.</li>
-		<li>Сырная шаурма — 250 руб.</li>
-		<li>Кофе Капучино — 110 руб.</li>
+		<li><b>Классическая шаурма с курицей</b> (350 г), 220 руб.</li>
+		<li><b>Сырная шаурма с двойным сыром</b> (380 г), 250 руб.</li>
+		<li><b>Кофе Капучино</b> (300 мл), 110 руб.</li>
 	</ol>
 
-	<h3>Другие блюда и напитки:</h3>
+	<br>
+
+	<h3>Закуски и напитки</h3>
 	<ul>
-		<li>Шаурма на тарелке — 300 руб.</li>
-		<li>Картофель фри — 120 руб.</li>
-		<li>Чай черный / зеленый — 60 руб.</li>
-		<li>Кофе Американо — 110 руб.</li>
+		<li><b>Шаурма на тарелке с картофелем</b>, 300 руб.</li>
+		<li><b>Острая шаурма с халапеньо</b>, 240 руб.</li>
+		<li><b>Картофель фри с соусом</b>, 120 руб.</li>
+		<li><b>Чай черный или зеленый</b>, 60 руб.</li>
+		<li><b>Кофе Американо</b>, 110 руб.</li>
 	</ul>
 
+	<p>Любой заказ плотно заворачиваем в фольгу и кладем в крафтовый пакет с салфетками. Удобно забрать с собой, еда останется горячей еще минимум полчаса. Напитки из холодильника или горячий кофе отдаем сразу на кассе, ждать не придется.</p>
+
+	<br>
 	<p><a href="index.html">Вернуться на главную</a></p>
 
-	<button id="musicBtn" onclick="toggleMusic()">Включить музыку</button>
+	<div style="text-align: right; margin-top: 20px;">
+		<button id="musicBtn" onclick="toggleMusic()">Включить музыку</button>
+	</div>
+
 	<audio id="player" src="music.mp3" loop></audio>
+
+	<footer>
+		<b>Режим работы:</b> ежедневно с 09:00 до 23:00. <b>Адрес:</b> ул. Центральная, 15<br><br>
+		&copy; 2026 Свежая шаурма и горячий кофе. Все права защищены.
+	</footer>
 
 	<script>
 		function toggleMusic() {

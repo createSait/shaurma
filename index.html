@@ -6,17 +6,91 @@
 		body {
 			font-family: Arial;
 			text-align: center;
+			background-color: #fff8eb;
+			color: #2b1810;
+			margin: 0;
+			padding: 20px;
+		}
+
+		h1 {
+			color: #b82914;
+			font-size: 36px;
+			text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+		}
+
+		h3 {
+			color: #d9531e;
+			margin-top: 30px;
+		}
+
+		p {
+			max-width: 650px;
+			margin: 12px auto;
+			line-height: 1.6;
+			font-size: 17px;
+		}
+
+		img {
+			border: 4px solid white;
+			box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+			margin: 15px 0;
 		}
 
 		ul, ol {
 			display: inline-block;
 			text-align: left;
+			background-color: white;
+			padding: 20px 40px;
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+			line-height: 1.7;
+			font-size: 17px;
+		}
+
+		a {
+			display: inline-block;
+			background-color: #d9531e;
+			color: white;
+			text-decoration: none;
+			font-weight: bold;
+			font-size: 18px;
+			padding: 14px 28px;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+			margin: 10px 0;
+		}
+
+		a:hover {
+			background-color: #b82914;
+		}
+
+		button {
+			background-color: #2b1810;
+			color: white;
+			border: none;
+			font-size: 16px;
+			padding: 12px 24px;
+			cursor: pointer;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+		}
+
+		button:hover {
+			background-color: #4a2a1c;
 		}
 
 		#musicBtn {
-			position: fixed;
-			bottom: 20px;
-			right: 20px;
+			background-color: #b82914;
+		}
+
+		#promo {
+			font-size: 20px;
+			font-weight: bold;
+			color: #b82914;
+		}
+
+		footer {
+			margin-top: 30px;
+			padding-top: 20px;
+			border-top: 2px solid #e0cbb3;
+			font-size: 15px;
 		}
 	</style>
 </head>
@@ -24,31 +98,48 @@
 <body>
 
 	<h1>Свежая шаурма и горячий кофе</h1>
-	<p>Готовим из свежих продуктов каждый день. Быстрая подача и доступные цены для сытного обеда или перекуса.</p>
+	<p>Готовим на углях и вертикальном гриле из свежих продуктов каждый день. Быстрая подача, сочные соусы и доступные цены для сытного обеда или перекуса.</p>
 
-	<img src="shaurma.jpg" alt="Шаурма" width="250">
+	<img src="shaurma.jpg" alt="Шаурма" width="280">
 
-	<p><a href="menu.html">Посмотреть меню и цены</a></p>
+	<p><a href="menu.html">Открыть меню и цены</a></p>
 
-	<h3>Почему выбирают нас:</h3>
+	<h3>Немного о том, как мы готовим</h3>
+	<p>Мы открылись с простой идеей. Хотелось делать нормальную и сытную еду без экономии на начинке. Мясо маринуем сами с вечера в специях и кефире, поэтому на гриле оно получается мягким и не пересыхает. Овощи режем небольшими партиями в течение дня, чтобы огурцы и капуста оставались хрустящими, а не превращались в кашу.</p>
+	<p>Отдельная гордость это наши соусы. Мы не льем обычный майонез из пакета, а замешиваем белый чесночный на сметане с зеленью и делаем свой томатный соус с легкой остринкой. Лаваш берем свежий, каждый рулет перед отдачей подрумяниваем на гриле до хрустящей корочки, чтобы он не размокал и удобно держался в руке.</p>
+	<p>Если спешите на учебу или работу, можно заскочить за стаканчиком зернового кофе. Варим на хорошей кофемашине, есть сиропы на выбор. Внутри есть пара столиков, где можно спокойно посидеть в тепле, подзарядить телефон и перекусить.</p>
+
+	<h3>Почему выбирают нас</h3>
 	<ul>
-		<li>Только свежее мясо и хрустящие овощи</li>
-		<li>Фирменный чесночный и сырный соус</li>
-		<li>Зерновой кофе свежего помола</li>
+		<li>Только свежее фермерское мясо и хрустящие овощи</li>
+		<li>Фирменный чесночный, сырный и томатный соусы</li>
+		<li>Хрустящий тонкий лаваш и ароматный зерновой кофе</li>
+		<li>Готовим прямо при вас за 5 минут</li>
 	</ul>
 
-	<h3>Как получить заказ без очереди:</h3>
-	<ol>
-		<li>Выберите блюда в разделе меню</li>
-		<li>Назовите заказ на кассе или по телефону</li>
-		<li>Заберите горячий заказ через 5 минут</li>
-	</ol><br><br>
+	<br>
 
-	<button onclick="showPromo()">Узнать акцию дня</button>
+	<h3>Как получить заказ без очереди</h3>
+	<ol>
+		<li>Выберите любимые блюда в разделе меню</li>
+		<li>Назовите заказ на кассе или оформите заранее</li>
+		<li>Заберите горячий заказ и напиток со скидкой</li>
+	</ol>
+
+	<br><br>
+	<button id="promoBtn" onclick="showPromo()">Узнать акцию дня</button>
 	<p id="promo"></p>
 
-	<button id="musicBtn" onclick="toggleMusic()">Включить музыку</button>
+	<div style="text-align: right; margin-top: 20px;">
+		<button id="musicBtn" onclick="toggleMusic()">Включить музыку</button>
+	</div>
+
 	<audio id="player" src="music.mp3" loop></audio>
+
+	<footer>
+		<b>Режим работы:</b> ежедневно с 09:00 до 23:00. <b>Адрес:</b> ул. Центральная, 15<br><br>
+		&copy; 2026 Свежая шаурма и горячий кофе. Все права защищены.
+	</footer>
 
 	<script>
 		function toggleMusic() {
@@ -64,8 +155,28 @@
 			}
 		}
 
+		let promoUsed = false;
+
 		function showPromo() {
-			document.getElementById("promo").innerText = "Акция дня: при заказе любой шаурмы горячий чай или кофе со скидкой 20%.";
+			if (promoUsed) {
+				return;
+			}
+
+			let promos = [
+				"Акция дня: при заказе любой шаурмы горячий чай или кофе со скидкой 20%!",
+				"Акция дня: двойной сыр в подарок при покупке двух классических шаурм!",
+				"Акция дня: картофель фри за полцены к любому заказу от 400 рублей!",
+				"Акция дня: фирменный чесночный или сырный соус бесплатно к шаурме на тарелке!",
+				"Акция дня: пятый кофе капучино в подарок при заказе с собой!"
+			];
+
+			let random = Math.floor(Math.random() * promos.length);
+			document.getElementById("promo").innerText = promos[random];
+
+			promoUsed = true;
+			let btn = document.getElementById("promoBtn");
+			btn.innerText = "Акция на сегодня получена";
+			btn.style.backgroundColor = "#888888";
 		}
 	</script>
 
